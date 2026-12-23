@@ -5,23 +5,23 @@ class Botrange < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/WebDecoy/botrange/releases/download/v0.91.1/botrange_0.91.1_darwin_arm64.tar.gz"
-      sha256 "f574927b422dc65f5c4edbf2c12f9d4031c37330178e20ed51ab398e9f6bd497"
+      url "https://github.com/WebDecoy/botrange/releases/download/v0.92.0/botrange_0.92.0_darwin_arm64.tar.gz"
+      sha256 "6fb9b560e856e1f2ec30950a5c0e85f79435b736e199ed3d07c9c134832e03f2"
     end
     on_intel do
-      url "https://github.com/WebDecoy/botrange/releases/download/v0.91.1/botrange_0.91.1_darwin_amd64.tar.gz"
-      sha256 "215d571e39b3ac8f30d4da0026a89a619f3aa10b45e94ec978ccd595741c1b3a"
+      url "https://github.com/WebDecoy/botrange/releases/download/v0.92.0/botrange_0.92.0_darwin_amd64.tar.gz"
+      sha256 "8487da42d11e22bf0b3ea1d9e3464e671f363e2625ea23ecccdfc53292e7413f"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/WebDecoy/botrange/releases/download/v0.91.1/botrange_0.91.1_linux_arm64.tar.gz"
-      sha256 "34b15d8bbc23c2b00574446d065d32552d764b4338f67ce6f76d0900387c116e"
+      url "https://github.com/WebDecoy/botrange/releases/download/v0.92.0/botrange_0.92.0_linux_arm64.tar.gz"
+      sha256 "2864c6cdef7bb5519c17c22075fea4081a725dcdbe2dcac2a4d07e202d102d26"
     end
     on_intel do
-      url "https://github.com/WebDecoy/botrange/releases/download/v0.91.1/botrange_0.91.1_linux_amd64.tar.gz"
-      sha256 "7bcafe9135e40cb49dd9c2d6ab9f2b4d795d73f571c04b750b2b9e1882b3f756"
+      url "https://github.com/WebDecoy/botrange/releases/download/v0.92.0/botrange_0.92.0_linux_amd64.tar.gz"
+      sha256 "9d782fa09642af463015a81cfcb6787c826029442e55b0732d40efbdab74038b"
     end
   end
 
